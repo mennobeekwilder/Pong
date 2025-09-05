@@ -4,16 +4,16 @@
   <Platform>Windows</Platform>
   <Config />
   <SourceFiles>
-    <File>C:/MonoGame/Pong/Pong/Content/balkGrow.png</File>
-    <File>C:/MonoGame/Pong/Pong/Content/balkwhite (1).png</File>
-    <File>C:/MonoGame/Pong/Pong/Content/ballGrow.png</File>
-    <File>C:/MonoGame/Pong/Pong/Content/ballwhite.png</File>
-    <File>C:/MonoGame/Pong/Pong/Content/bounceOne.mp3</File>
-    <File>C:/MonoGame/Pong/Pong/Content/bounceTwo.mp3</File>
-    <File>C:/MonoGame/Pong/Pong/Content/middleLineNew.png</File>
-    <File>C:/MonoGame/Pong/Pong/Content/pedro_pedro_pe.png</File>
-    <File>C:/MonoGame/Pong/Pong/Content/pointScored.mp3</File>
-    <File>C:/MonoGame/Pong/Pong/Content/Score.spritefont</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/balkGrow.png</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/balkwhite (1).png</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/ballGrow.png</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/ballwhite.png</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/bounceOne.mp3</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/bounceTwo.mp3</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/middleLineNew.png</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/pedro_pedro_pe.png</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/pointScored.mp3</File>
+    <File>C:/Users/menno/OneDrive/Documenten/GitHub/Pong/Content/Score.spritefont</File>
   </SourceFiles>
   <DestFiles>
     <File xsi:nil="true" />

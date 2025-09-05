@@ -61,6 +61,11 @@ public class Game1 : Game
     private int pedroCurrentFrame = 0;
     private float pedroFrameTimer = 0f;
     private float pedroFrameDuration = 1f / 6f; // 6 fps
+    private Random random = new Random();
+    private Color partyColor = Color.Black;
+    private double colorChangeTimer = 0;
+    private double colorChangeInterval = 0.1; // in seconds
+
 
     public Game1()
     {
@@ -253,8 +258,13 @@ public class Game1 : Game
     {
         if (partyMode)
         {
-            Random r = new Random();
-            GraphicsDevice.Clear(new Color(r.Next(256), r.Next(256), r.Next(256)));
+            colorChangeTimer += gameTime.ElapsedGameTime.TotalSeconds;
+
+            if (colorChangeTimer >= colorChangeInterval)
+            {
+                partyColor = new Color(random.Next(256), random.Next(256), random.Next(256)); colorChangeTimer = 0;
+            }
+            GraphicsDevice.Clear(partyColor);
         }
         else
         {
